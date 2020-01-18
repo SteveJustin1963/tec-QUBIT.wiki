@@ -1,4 +1,4 @@
-Welcome to the tecQUBIT wiki!
+Welcome to the tec-QUBIT wiki!
 
 Port 
 
