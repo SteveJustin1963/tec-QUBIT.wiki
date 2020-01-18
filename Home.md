@@ -1,4 +1,4 @@
-Welcome to the QUANtec wiki!
+Welcome to the tecQUBIT wiki!
 
 Port 
 
