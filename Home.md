@@ -16,3 +16,5 @@ https://www.sciencealert.com/new-chip-promises-to-bridge-the-gap-between-classic
 https://www.eurekalert.org/pub_releases/2019-09/pu-mq091719.php
 
 
+## Iterate
+combine qbit or pbit with stochastic computer [https://github.com/SteveJustin1963/tec-STOCH]
