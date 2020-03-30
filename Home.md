@@ -1,10 +1,11 @@
 Welcome to the tec-QUBIT wiki!
 
-Port 
+## Port to the TEC-1
 
 https://turbofuture.com/computers/build-quantum-computer
 
-to the TEC-1
+https://github.com/Spooky-Manufacturing
+
 
 ## Literature Review
 
