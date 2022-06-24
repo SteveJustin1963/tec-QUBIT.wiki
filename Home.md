@@ -29,7 +29,7 @@ There are many physical two-state systems that exist. Some examples include:
 3) A particle in a double-well potential
 4) A qubit
 
-### A Two-Level Atom: 
+### Two-Level Atom: 
 
 Part of the [Lecture Notes in Physics](https://link.springer.com/bookseries/5304) book series (LNP,volume 782)
 A two-level atom is perhaps the simplest quantum system, but in spite of this it has a very rich behaviour. So, it represents an ideal physical system to illustrate the theory presented so far [1]. The fluorescence spectrum (Fluorescence is a type of luminescence caused by photons exciting a molecule, raising it to an electronic excited state. Fluorescence spectroscopy uses a beam of light that excites the electrons in molecules of certain compounds, and causes them to emit light.) of a two-level atom stimulated by an intense monochromatic laser (only one wavelength. This is called monochromatic light.) is highly non-trivial; it presents a typical three-peaked structure, which is now known as Mollow spectrum (https://demonstrations.wolfram.com/MollowTriplet/) [2]. A measurement scheme which allows to obtain the spectrum is the heterodyne detection (https://en.wikipedia.org/wiki/Optical_heterodyne_detection)(heterodyning. Definition of heterodyne (Entry 2 of 2) transitive verb. : to combine (something, such as a radio frequency) with a different frequency so that a beat is produced...heterodyne principle?
@@ -38,6 +38,18 @@ The principle that multiple frequencies applied to a nonlinear device produce ne
 https://en.wikipedia.org/wiki/Jaynes-Cummings_model
 
 
+### spin-1/2 particle
+https://en.wikipedia.org/wiki/Spin-1/2
+What is a spin half particle? A spin- 1/2 particle is characterized by an angular momentum quantum number for spin s of 1/2. In solutions of the Schrödinger equation, angular momentum is quantized according to this number, so that total spin angular momentum...half-integer spins and are fermions. As an example, electrons have half-integer spin and are fermions that obey the Pauli exclusion principle, while photons have integer spin and do not...
+![download](https://user-images.githubusercontent.com/58069246/175720377-a75c3319-c429-4dea-b2d2-62e2df9fc878.jpg)
+![download](https://user-images.githubusercontent.com/58069246/175720388-602e7483-66d0-432d-89a2-f202e722d7fb.png)
 
+
+
+
+### particle in a double-well potential
+
+
+###  qubit
 
 
