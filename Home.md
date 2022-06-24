@@ -28,3 +28,16 @@ There are many physical two-state systems that exist. Some examples include:
 2) A spin-1/2 particle
 3) A particle in a double-well potential
 4) A qubit
+
+### A Two-Level Atom: 
+
+General Setup
+[Alberto Barchielli](https://link.springer.com/chapter/10.1007/978-3-642-01298-3_8#auth-Alberto-Barchielli) & [Matteo Gregoratti](https://link.springer.com/chapter/10.1007/978-3-642-01298-3_8#auth-Matteo-Gregoratti) 
+Chapter
+[First Online: 25 May 2009](https://link.springer.com/chapter/10.1007/978-3-642-01298-3_8#chapter-info)
+1351 Accesses
+
+Part of the [Lecture Notes in Physics](https://link.springer.com/bookseries/5304) book series (LNP,volume 782)
+
+A two-level atom is perhaps the simplest quantum system, but in spite of this it has a very rich behaviour. So, it represents an ideal physical system to illustrate the theory presented so far [1]. The fluorescence spectrum of a two-level atom stimulated by an intense monochromatic laser is highly non-trivial; it presents a typical three-peaked structure, which is now known as Mollow spectrum [2]. A measurement scheme which allows to obtain the spectrum is the heterodyne detection, which we discussed in Chap. 7. This simple quantum system presents also another typical quantum phenomenon, the “squeezing” of the fluorescence light, which can be revealed by homodyne detection [3].
+
