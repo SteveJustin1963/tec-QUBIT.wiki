@@ -17,4 +17,14 @@ quantum computing is a promising approach to quantum computing that uses the pro
 ### A Rydberg atom 
 is an excited atom with one or more electrons that have a very high principal quantum number, n. The higher the value of n, the farther the electron is from the nucleus, on average. Rydberg atom arrays are a leading platform for quantum computing and simulation, combining strong interactions with highly coherent operations and flexible geometries. However, the achievable fidelities are limited by the finite lifetime of the Rydberg states, as well as technical imperfections such as atomic motion.
 
+### chat
+what physical two-state systems exist ?
 
+
+
+There are many physical two-state systems that exist. Some examples include:
+
+1) A two-level atom
+2) A spin-1/2 particle
+3) A particle in a double-well potential
+4) A qubit
