@@ -45,6 +45,7 @@ What is a spin half particle? A spin- 1/2 particle is characterized by an angula
 ![download](https://user-images.githubusercontent.com/58069246/175720388-602e7483-66d0-432d-89a2-f202e722d7fb.png)
 
 The energy of one electron is -13.6 eV. using this what is the frequency of  schrodinger wave of an electron...The frequency of the Schrödinger wave of an electron is 2.42×10^15 Hz.
+
 ![324px-Light_spectrum svg](https://user-images.githubusercontent.com/58069246/175774831-2f3f6a44-2d19-42c6-9acd-4cd3f656225d.png)
 ![download](https://user-images.githubusercontent.com/58069246/175774845-e9be794d-c170-4724-ac9c-0f693fff2ae7.png)
 ![download](https://user-images.githubusercontent.com/58069246/175774854-2e4f1020-4c83-421c-9905-1bbb01a82b4d.png)
