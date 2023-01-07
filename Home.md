@@ -129,14 +129,28 @@ where x is the input quantum state, omega is a complex root of unity, and N is t
 The QFT algorithm is implemented using a series of quantum gates that manipulate the quantum state in a specific way. For example, the QFT algorithm for a three-qubit state might involve the following operations:
 ```
 Initialize the quantum state: |x> = |0>|0>|0>
-Apply a Hadamard gate to the first qubit: |x> = H|0>|0>|0> = (|0> + |1>)/sqrt(2) |0>|0>
-Apply a controlled-not (CNOT) gate with the first qubit as the control and the second qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>) / sqrt(2)
-Apply a controlled-not gate with the second qubit as the control and the third qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + |1>) / sqrt(2)
-Apply a phase shift gate to the third qubit: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2)
-Apply a controlled-not gate with the first qubit as the control and the third qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2)
-Apply a controlled-not gate with the second qubit as the control and the third qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2)
-Apply a Hadamard gate to the third qubit: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) ((|0> + i|1>) / sqrt(2))((|0> + |1>)/sqrt(2)) (|0> + i|1>) / sqrt(2)
+Apply a Hadamard gate to the first qubit: 
+|x> = H|0>|0>|0> = (|0> + |1>)/sqrt(2) |0>|0>
+
+Apply a controlled-not (CNOT) gate with the first qubit as the control and the second qubit as the target: 
+|x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>) / sqrt(2)
+
+Apply a controlled-not gate with the second qubit as the control and the third qubit as the target: 
+|x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + |1>) / sqrt(2)
+
+Apply a phase shift gate to the third qubit: 
+|x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2)
+
+Apply a controlled-not gate with the first qubit as the control and the third qubit as the target: 
+|x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2)
+
+Apply a controlled-not gate with the second qubit as the control and the third qubit as the target: 
+|x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2)
+
+Apply a Hadamard gate to the third qubit: 
+|x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) ((|0> + i|1>) / sqrt(2))((|0> + |1>)/sqrt(2)) (|0> + i|1>) / sqrt(2)
 ```
-This sequence of gates will transform the initial quantum state |x> into the desired output state, which represents the frequency decomposition of the input state.
+This sequence of gates will transform the initial quantum state |x> into the desired output state, 
+which represents the frequency decomposition of the input state.
 
 
