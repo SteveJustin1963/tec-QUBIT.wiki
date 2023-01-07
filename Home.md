@@ -1,27 +1,23 @@
 # Hardware
 
 
-### Trapped ion 
+## Trapped ion 
 quantum computer is one proposed approach to a large-scale quantum computer. Ions, or charged atomic particles, can be confined and suspended in free space using electromagnetic fields. Qubits are stored in stable electronic states of each ion, and quantum information can be transferred through the collective quantized motion of the ions in a shared trap (interacting through the Coulomb force).
 ![image](https://user-images.githubusercontent.com/58069246/168207454-cc6a2071-af5d-4573-9c68-e3f67c1d8f4c.png)
 
 
  
-### Diamond-based 
+## Diamond-based 
 quantum computing is a promising approach to quantum computing that uses the properties of diamonds to create qubits. Diamonds have a number of properties that make them ideal for quantum computing, including their long coherence times, which allow them to remain in a quantum state for a long time. Additionally, diamonds can be easily manipulated and controlled, making them well-suited for use in quantum computers. Synthetic diamonds have high thermal conductivity and is an electrical insulator. It has a type of impurity called an N-V center, in which a nitrogen atom takes the place of one carbon atom in the diamond, and a vacancy takes the place of a neighboring carbon. An unpaired electron circulates around the nitrogen-vacancy center. This electron can be excited or polarized by a laser.  When excited, the electron emits a single photon as it falls back to a lower energy state. The electron can be put into a quantum superposition where it has both spin up and spin down, so it could potentially be used as a qubit, a quantum bit that is both 0 and 1 at the same time that would form the basis of a quantum computer.
 
 
-### Quantum dots 
+## Quantum dots 
 (QDs) are man-made nanoscale crystals that that can transport electrons. When UV light hits these semiconducting nanoparticles, they can emit light of various colors. These artificial semiconductor nanoparticles that have found applications in composites, solar cells and fluorescent biological labels.
 
-### A Rydberg atom 
+## A Rydberg atom 
 is an excited atom with one or more electrons that have a very high principal quantum number, n. The higher the value of n, the farther the electron is from the nucleus, on average. Rydberg atom arrays are a leading platform for quantum computing and simulation, combining strong interactions with highly coherent operations and flexible geometries. However, the achievable fidelities are limited by the finite lifetime of the Rydberg states, as well as technical imperfections such as atomic motion.
 
-### chat
-what physical two-state systems exist ?
-
-
-
+## physical two-state systems
 There are many physical two-state systems that exist. Some examples include:
 
 1) A two-level atom
@@ -29,22 +25,52 @@ There are many physical two-state systems that exist. Some examples include:
 3) A particle in a double-well potential
 4) A qubit
 
-### Two-Level Atom: 
+## Two-Level Atom: 
+A two-level atom is a simple quantum system that consists of two energy levels, which can be represented by a two-dimensional quantum state. This system can be used to model a wide range of physical phenomena, including the fluorescence spectrum of an atom stimulated by a monochromatic laser. The fluorescence spectrum of a two-level atom is a measure of the intensity of the emitted light as a function of the wavelength. It can be measured using a technique called heterodyne detection, which involves combining the light from the atom with a reference light beam to produce a beat frequency. The fluorescence spectrum of a two-level atom stimulated by a monochromatic laser typically exhibits a three-peaked structure known as the Mollow spectrum. This structure is a result of the interaction between the laser and the atom, and can be used to study the quantum dynamics of the system.
+In addition to the Mollow spectrum, a two-level atom can also exhibit the phenomenon of "squeezing" of the fluorescence light. This occurs when the fluctuations in the intensity of the emitted light are reduced below the level that would be expected in a classical system. This can be revealed using a technique called homodyne detection, which involves comparing the light from the atom with a local oscillator beam.
+Overall, the two-level atom is a simple but rich quantum system that can be used to study a wide range of quantum phenomena, including the Mollow spectrum and the squeezing of light.
 
+```
 Part of the [Lecture Notes in Physics](https://link.springer.com/bookseries/5304) book series (LNP,volume 782)
 A two-level atom is perhaps the simplest quantum system, but in spite of this it has a very rich behaviour. So, it represents an ideal physical system to illustrate the theory presented so far [1]. The fluorescence spectrum (Fluorescence is a type of luminescence caused by photons exciting a molecule, raising it to an electronic excited state. Fluorescence spectroscopy uses a beam of light that excites the electrons in molecules of certain compounds, and causes them to emit light.) of a two-level atom stimulated by an intense monochromatic laser (only one wavelength. This is called monochromatic light.) is highly non-trivial; it presents a typical three-peaked structure, which is now known as Mollow spectrum (https://demonstrations.wolfram.com/MollowTriplet/) [2]. A measurement scheme which allows to obtain the spectrum is the heterodyne detection (https://en.wikipedia.org/wiki/Optical_heterodyne_detection)(heterodyning. Definition of heterodyne (Entry 2 of 2) transitive verb. : to combine (something, such as a radio frequency) with a different frequency so that a beat is produced...heterodyne principle?
 The principle that multiple frequencies applied to a nonlinear device produce new frequencies that are sums and differences of the applied frequencies and their harmonics.) , which we discussed in Chap. 7. This simple quantum system presents also another typical quantum phenomenon, the “squeezing” of the fluorescence light (https://en.wikipedia.org/wiki/Squeezed_states_of_light) (https://physics.aps.org/articles/v9/77) , which can be revealed by homodyne detection [3].
 
 https://en.wikipedia.org/wiki/Jaynes-Cummings_model
-
+```
 
 ### spin-1/2 particle
 https://en.wikipedia.org/wiki/Spin-1/2
 What is a spin half particle? A spin- 1/2 particle is characterized by an angular momentum quantum number for spin s of 1/2. In solutions of the Schrödinger equation, angular momentum is quantized according to this number, so that total spin angular momentum...half-integer spins and are fermions. As an example, electrons have half-integer spin and are fermions that obey the Pauli exclusion principle, while photons have integer spin and do not...
+A spin-1/2 particle is a type of quantum particle that has a spin angular momentum quantum number of 1/2. This means that the particle's angular momentum is quantized according to the value 1/2, and the total spin angular momentum of the particle can only take on values of +1/2 or -1/2.
+
+Particles with half-integer spin, such as electrons, are known as fermions. These particles obey the Pauli exclusion principle, which states that no two fermions can occupy the same quantum state simultaneously. This leads to a number of important consequences, such as the fact that fermions can form a stable, solid material (like a metal) when they are cooled to very low temperatures.
+
+In contrast, particles with integer spin, such as photons, are known as bosons. Bosons do not obey the Pauli exclusion principle, and as a result they can exist in the same quantum state simultaneously. This leads to a number of interesting phenomena, such as the phenomenon of Bose-Einstein condensation, in which a group of bosons can behave as a single entity with a single wave function.
+
+Overall, spin-1/2 particles are an important class of quantum particles that have a number of unique properties and can exhibit a wide range of interesting quantum phenomena.
+
 ![download](https://user-images.githubusercontent.com/58069246/175720377-a75c3319-c429-4dea-b2d2-62e2df9fc878.jpg)
 ![download](https://user-images.githubusercontent.com/58069246/175720388-602e7483-66d0-432d-89a2-f202e722d7fb.png)
 
-The energy of one electron is -13.6 eV. using this what is the frequency of  schrodinger wave of an electron...The frequency of the Schrödinger wave of an electron is 2.42×10^15 Hz.
+## eg
+The energy of one electron is -13.6 eV. using this what is the frequency of  schrodinger wave of an electron...The frequency of the Schrödinger wave of an electron is 2.42×10^15 Hz. but the frequency of the Schrödinger wave of an electron can be calculated using the relevant quantum numbers:
+Suppose we have an electron with an energy of E = -13.6 eV (the ground state energy of an electron in a hydrogen atom). To determine the frequency of the Schrödinger wave of this electron, we can use the following equation:
+```
+f = E/h = (-13.6 eV)/(4.135667662 x 10^-15 eV*s) = -3.30 x 10^15 Hz
+```
+This equation states that the frequency of the Schrödinger wave is equal to the energy of the particle divided by the reduced Planck constant (h). By plugging in the value of E and h, we can calculate the frequency of the wave.
+In this example, the frequency of the Schrödinger wave is `-3.30 x 10^15 Hz`. This is the frequency that corresponds to the energy of the electron in its ground state.
+
+## eg 
+how the frequency of the Schrödinger wave of a quantum particle can be calculated using the relevant quantum numbers:
+Suppose we have a particle with an energy of E = 10 eV and an angular momentum of L = 4 units. To determine the frequency of the Schrödinger wave of this particle, we can use the following equation:
+```
+f = E/h = (10 eV)/(4.135667662 x 10^-15 eV*s) = 2.42 x 10^15 Hz
+```
+This equation states that the frequency of the Schrödinger wave is equal to the energy of the particle divided by the reduced Planck constant (h). By plugging in the values of E and h, we can calculate the frequency of the wave. In this example, the frequency of the Schrödinger wave is `2.42 x 10^15 Hz`. This is the frequency that corresponds to the energy and angular momentum of the particle.
+
+
+
 
 ![324px-Light_spectrum svg](https://user-images.githubusercontent.com/58069246/175774831-2f3f6a44-2d19-42c6-9acd-4cd3f656225d.png)
 ![download](https://user-images.githubusercontent.com/58069246/175774845-e9be794d-c170-4724-ac9c-0f693fff2ae7.png)
