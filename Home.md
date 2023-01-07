@@ -80,9 +80,63 @@ This equation states that the frequency of the Schrödinger wave is equal to the
 https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)
 
 
-### particle in a double-well potential
+## particle in a double-well potential
+xxxxxx
+
+##  qubit
+xxxxx
+
+## Fourier checking
+Fourier checking refers to the process of using Fourier analysis to verify the accuracy of a mathematical model or simulation.
+Fourier analysis is a mathematical technique that decomposes a function or signal into its constituent frequency components. This can be useful for understanding the underlying frequency content of a signal, and for identifying patterns or trends in the data.
+To perform Fourier checking, one would typically compare the results of a Fourier analysis of the model or simulation to the results of a Fourier analysis of experimental data. If the two sets of results are in good agreement, it suggests that the model or simulation is accurate. If there are significant discrepancies between the two sets of results, it may indicate that the model or simulation is not accurately representing the system being studied.
+Fourier checking is often used in scientific and engineering applications, where it is important to ensure that mathematical models and simulations are accurate and reliable. It can also be used to identify and troubleshoot problems with a model or simulation, and to suggest ways to improve its accuracy.
 
 
-###  qubit
+## relate to quantum circuits
+Fourier checking can be used to verify the accuracy of quantum circuits, which are circuits designed to implement quantum algorithms and perform quantum computations. Quantum circuits are typically designed and simulated using computer software, and it is important to ensure that the circuits are accurate and reliable before they are implemented in hardware. Fourier checking can be used to verify the accuracy of the simulations by comparing the results of a Fourier analysis of the simulated quantum circuit to the results of a Fourier analysis of experimental data.
+If the two sets of results are in good agreement, it suggests that the quantum circuit is behaving as expected and that the simulation is accurate. If there are discrepancies between the two sets of results, it may indicate that there are errors or issues with the quantum circuit or the simulation, and further analysis may be needed to identify and resolve these problems.
+Overall, Fourier checking can be a useful tool for verifying the accuracy of quantum circuits and ensuring that they are functioning properly.
+
+## example 
+of how Fourier checking might be used to verify the accuracy of a quantum circuit:
+
+Suppose we have designed and simulated a quantum circuit that is intended to perform a particular quantum algorithm. We can use software to generate a simulated output of the quantum circuit, which represents the expected behavior of the circuit.
+Next, we can perform a Fourier analysis of the simulated output to determine the frequency content of the signal. This will give us a set of frequency components and their corresponding amplitudes.
+We can then compare these results to the results of a Fourier analysis of experimental data, which represents the actual behavior of the quantum circuit when it is implemented in hardware. If the two sets of results are in good agreement, it suggests that the quantum circuit is functioning as expected and that the simulation is accurate.
+On the other hand, if there are significant discrepancies between the two sets of results, it may indicate that there are errors or issues with the quantum circuit or the simulation, and further analysis may be needed to identify and resolve these problems.
+This is just one simple example of how Fourier checking can be used to verify the accuracy of a quantum circuit. In practice, the specific details of the Fourier analysis and the comparison of the results will depend on the specific characteristics of the quantum circuit and the data being analyzed.
+
+## maths
+Fourier checking requires specific information about the quantum circuit and the data being analyzed.
+In general, Fourier checking involves performing a Fourier analysis of the output of a quantum circuit (either simulated or experimental) to determine the frequency content of the signal. This can be done using various mathematical techniques, such as the discrete Fourier transform (DFT) or the fast Fourier transform (FFT).
+The results of the Fourier analysis will typically be represented as a set of frequency components and their corresponding amplitudes. These results can then be compared to the results of a Fourier analysis of experimental data to verify the accuracy of the quantum circuit.
+If the two sets of results are in good agreement, it suggests that the quantum circuit is behaving as expected and that the simulation is accurate. If there are discrepancies between the two sets of results, it may indicate that there are errors or issues with the quantum circuit or the simulation, and further analysis may be needed to identify and resolve these problems.
+
+## Quantum Fourier transform (QFT) 
+is a quantum algorithm that is closely related to Fourier analysis.
+Fourier analysis is a mathematical technique that decomposes a function or signal into its constituent frequency components, and the QFT is a quantum algorithm that performs a similar decomposition on quantum states.
+The QFT is a key building block in many quantum algorithms, and has a wide range of applications, including quantum phase estimation, quantum phase detection, and quantum discrete logarithm. It is also used in the quantum version of the Fast Fourier Transform (FFT), which is a widely used algorithm for efficiently computing the Fourier transform of a signal.
+While the QFT is related to Fourier analysis, it is a fundamentally quantum mechanical process that takes advantage of the unique properties of quantum systems, such as superposition and entanglement. As such, it is not directly related to the process of Fourier checking, which involves verifying the accuracy of a quantum circuit or simulation using Fourier analysis.
+
+## maths
+QFT is a quantum algorithm that operates on a quantum state represented by a wave function. It performs a decomposition of the wave function into its constituent frequency components, similar to the way that Fourier analysis decomposes a classical signal into its frequency components.
+The QFT can be represented mathematically using the following formula:
+```
+QFT[x] = sum(x[k] * omega^k / sqrt(N), k=0..N-1)
+```
+where x is the input quantum state, omega is a complex root of unity, and N is the number of qubits in the quantum state.
+The QFT algorithm is implemented using a series of quantum gates that manipulate the quantum state in a specific way. For example, the QFT algorithm for a three-qubit state might involve the following operations:
+```
+Initialize the quantum state: |x> = |0>|0>|0>
+Apply a Hadamard gate to the first qubit: |x> = H|0>|0>|0> = (|0> + |1>)/sqrt(2) |0>|0>
+Apply a controlled-not (CNOT) gate with the first qubit as the control and the second qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>) / sqrt(2)
+Apply a controlled-not gate with the second qubit as the control and the third qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + |1>) / sqrt(2)
+Apply a phase shift gate to the third qubit: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2)
+Apply a controlled-not gate with the first qubit as the control and the third qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2)
+Apply a controlled-not gate with the second qubit as the control and the third qubit as the target: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2) (|0> + i|1>) / sqrt(2)
+Apply a Hadamard gate to the third qubit: |x> = (|0> + |1>)/sqrt(2) |0> (|0> + |1>)/sqrt(2) ((|0> + i|1>) / sqrt(2))((|0> + |1>)/sqrt(2)) (|0> + i|1>) / sqrt(2)
+```
+This sequence of gates will transform the initial quantum state |x> into the desired output state, which represents the frequency decomposition of the input state.
 
 
