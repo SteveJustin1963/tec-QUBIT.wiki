@@ -293,9 +293,11 @@ The Z Rotations gate (RZ), which applies a rotation around the z-axis of the Blo
 [e^(-iθ/2) 0]
 [0 e^(iθ/2)]
 
-The Quantum Fourier Transform (QFT) gate, which is a multi-qubit gate that applies the quantum Fourier transform to the state of a qubit register.
+The Quantum Fourier Transform (QFT) gate, which is a multi-qubit gate that applies the quantum 
+Fourier transform to the state of a qubit register.
 
-The Quantum Amplitude Amplification (QAA) gate, which is a multi-qubit gate that amplifies the amplitude of a desired state in a quantum state superposition.
+The Quantum Amplitude Amplification (QAA) gate, which is a multi-qubit gate that amplifies the 
+amplitude of a desired state in a quantum state superposition.
 
 The Qubit Swap gate, which swaps the state of two qubits.
 
@@ -305,8 +307,9 @@ The Qubit Inversion gate, which flips the state of a qubit.
 
 The Qubit Phase Shift gate, which applies a phase shift to the state of a qubit.
 
-The Qubit Amplitude Amplification gate, which amplifies the amplitude of a desired state in a quantum state superposition.
+The Qubit Amplitude Amplification gate, which amplifies the amplitude of a desired state in a 
+quantum state superposition.
 
-The Quantum Logic gate, which is a multi-qubit gate that performs a logical operation on the state of a qubit register.
-
+The Quantum Logic gate, which is a multi-qubit gate that performs a logical operation 
+on the state of a qubit register.
 ```
