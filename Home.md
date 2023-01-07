@@ -153,4 +153,160 @@ Apply a Hadamard gate to the third qubit:
 This sequence of gates will transform the initial quantum state |x> into the desired output state, 
 which represents the frequency decomposition of the input state.
 
+## Hadamard gate 
+(also known as the H gate) is a quantum gate that transforms a quantum state into another quantum state according to the following formula:
+```
+H|0⟩ = √(1/2)|0⟩ + √(1/2)|1⟩
+H|1⟩ = √(1/2)|0⟩ - √(1/2)|1⟩
+```
+The Hadamard gate is a single-qubit gate that takes a qubit in an arbitrary state and returns it to a state that is evenly distributed between |0⟩ and |1⟩. This property makes it a useful gate for creating superpositions, which are an essential component of many quantum algorithms.
 
+The Hadamard gate is often represented by the following matrix:
+```
+[1 1]
+[1 -1]
+```
+This matrix can be multiplied with a state vector to apply the Hadamard gate to a qubit. For example, if we wanted to apply the Hadamard gate to the |0⟩ state, we could multiply the state vector [1, 0] by the matrix above to get the new state vector [√(1/2), √(1/2)].
+
+## controlled-NOT (CNOT) gate 
+is a two-qubit gate that operates on a control qubit and a target qubit. It performs a NOT operation on the target qubit if and only if the control qubit is in the state |1⟩. If the control qubit is in the state |0⟩, the CNOT gate leaves the target qubit unchanged.
+
+The CNOT gate is often represented by the following matrix:
+```
+[1 0 0 0]
+[0 1 0 0]
+[0 0 0 1]
+[0 0 1 0]
+```
+This matrix can be multiplied with a state vector to apply the CNOT gate to two qubits. For example, if the control qubit is in the state |0⟩ and the target qubit is in the state |1⟩, applying the CNOT gate will leave the qubits in the same state: |0⟩|1⟩. If the control qubit is in the state |1⟩ and the target qubit is in the state |0⟩, applying the CNOT gate will flip the state of the target qubit: |1⟩|1⟩.
+
+The CNOT gate is an important building block in many quantum algorithms, as it allows for the creation of entangled states and the implementation of quantum logic gates. It is also used to create quantum circuits that can perform tasks that are difficult or impossible to accomplish with classical computers.
+
+## phase shift gate, 
+also known as the phase gate or the S gate, is a single-qubit quantum gate that applies a phase shift to the state of a qubit. The phase shift gate is defined as:
+```
+S|0⟩ = |0⟩
+S|1⟩ = i|1⟩
+```
+where i is the imaginary unit, equal to √(-1).
+
+The phase shift gate is often represented by the following matrix:
+```
+[1 0]
+[0 i]
+```
+This matrix can be multiplied with a state vector to apply the phase shift gate to a qubit. For example, if we wanted to apply the phase shift gate to the |1⟩ state, we could multiply the state vector [0, 1] by the matrix above to get the new state vector [0, i].
+
+The phase shift gate is an important building block in many quantum algorithms, as it allows for the creation of quantum superpositions and the implementation of quantum logic gates. It is also used to create quantum circuits that can perform tasks that are difficult or impossible to accomplish with classical computers.
+
+## wiki 
+- https://en.wikipedia.org/wiki/Quantum_logic_gate
+- https://en.wikipedia.org/wiki/List_of_quantum_logic_gates
+
+list of some common quantum gates:
+```
+Hadamard gate (H gate):
+[1 1]
+[1 -1]
+
+Pauli-X gate (NOT gate):
+[0 1]
+[1 0]
+
+Pauli-Y gate:
+[0 -i]
+[i 0]
+
+Pauli-Z gate:
+[1 0]
+[0 -1]
+
+Phase shift gate (S gate):
+[1 0]
+[0 i]
+
+T gate:
+[1 0]
+[0 e^(iπ/4)]
+
+Controlled-NOT (CNOT) gate:
+[1 0 0 0]
+[0 1 0 0]
+[0 0 0 1]
+[0 0 1 0]
+
+Controlled-X (CX) gate:
+[1 0 0 0]
+[0 1 0 0]
+[0 0 0 1]
+[0 0 1 0]
+
+Controlled-Y (CY) gate:
+[1 0 0 0]
+[0 1 0 0]
+[0 0 0 -i]
+[0 0 i 0]
+
+Controlled-Z (CZ) gate:
+[1 0 0 0]
+[0 1 0 0]
+[0 0 1 0]
+[0 0 0 -1]
+
+Toffoli gate:
+[1 0 0 0 0 0 0 0]
+[0 1 0 0 0 0 0 0]
+[0 0 1 0 0 0 0 0]
+[0 0 0 1 0 0 0 0]
+[0 0 0 0 1 0 0 0]
+[0 0 0 0 0 1 0 0]
+[0 0 0 0 0 0 0 1]
+[0 0 0 0 0 0 1 0]
+
+SWAP gate:
+[1 0 0 0]
+[0 0 1 0]
+[0 1 0 0]
+[0 0 0 1]
+
+FREDKIN gate:
+[1 0 0 0 0 0]
+[0 1 0 0 0 0]
+[0 0 1 0 0 0]
+[0 0 0 1 0 0]
+[0 0 0 0 0 1]
+[0 0 0 0 1 0]
+```
+more
+```
+The Rotation gates, which include the RX, RY, and RZ gates, which apply rotations to the state of a qubit around the x, y, and z axes, respectively.
+
+The X Rotations gate (RX), which applies a rotation around the x-axis of the Bloch sphere:
+[cos(θ/2) -isin(θ/2)]
+[isin(θ/2) cos(θ/2)]
+
+The Y Rotations gate (RY), which applies a rotation around the y-axis of the Bloch sphere:
+[cos(θ/2) -isin(θ/2)]
+[isin(θ/2) cos(θ/2)]
+
+The Z Rotations gate (RZ), which applies a rotation around the z-axis of the Bloch sphere:
+[e^(-iθ/2) 0]
+[0 e^(iθ/2)]
+
+The Quantum Fourier Transform (QFT) gate, which is a multi-qubit gate that applies the quantum Fourier transform to the state of a qubit register.
+
+The Quantum Amplitude Amplification (QAA) gate, which is a multi-qubit gate that amplifies the amplitude of a desired state in a quantum state superposition.
+
+The Qubit Swap gate, which swaps the state of two qubits.
+
+The Qubit Rotation gate, which applies a rotation to the state of a qubit.
+
+The Qubit Inversion gate, which flips the state of a qubit.
+
+The Qubit Phase Shift gate, which applies a phase shift to the state of a qubit.
+
+The Qubit Amplitude Amplification gate, which amplifies the amplitude of a desired state in a quantum state superposition.
+
+The Quantum Logic gate, which is a multi-qubit gate that performs a logical operation on the state of a qubit register.
+
+```
