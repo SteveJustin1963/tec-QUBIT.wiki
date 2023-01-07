@@ -168,7 +168,7 @@ The Hadamard gate is often represented by the following matrix:
 ```
 This matrix can be multiplied with a state vector to apply the Hadamard gate to a qubit. For example, if we wanted to apply the Hadamard gate to the |0⟩ state, we could multiply the state vector [1, 0] by the matrix above to get the new state vector [√(1/2), √(1/2)].
 
-## controlled-NOT (CNOT) gate 
+## controlled-NOT (CNOT) gate `CNOT.C`
 is a two-qubit gate that operates on a control qubit and a target qubit. It performs a NOT operation on the target qubit if and only if the control qubit is in the state |1⟩. If the control qubit is in the state |0⟩, the CNOT gate leaves the target qubit unchanged.
 
 The CNOT gate is often represented by the following matrix:
