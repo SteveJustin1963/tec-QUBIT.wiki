@@ -241,61 +241,79 @@ This matrix can be multiplied with a state vector to apply the phase shift gate 
 
 The phase shift gate is an important building block in many quantum algorithms, as it allows for the creation of quantum superpositions and the implementation of quantum logic gates. It is also used to create quantum circuits that can perform tasks that are difficult or impossible to accomplish with classical computers.
 
-## wiki 
+
+## Port to the TEC-1 - quantum random number generator (QRNG).
+- https://turbofuture.com/computers/build-quantum-computer
+- https://github.com/Spooky-Manufacturing
+- https://en.wikipedia.org/wiki/KLM_protocol
+
+
+This program generates a random bit using a quantum random number generator (QRNG).
+The triggerPin is pulsed high for 3 milliseconds, then low. This triggers the quantum circuit, which produces a random output of photons.
+The photons are then detected by two photoresistors, hPin and vPin. The photoresistors output a voltage proportional to the number of photons they detect.
+The H and V variables store the output of the photoresistors. If H is greater than V, then a 0 is outputted. If V is greater than H, then a 1 is outputted. If H and V are equal, the program runs again until a random bit can be generated.
+
+```
+a.c
+a.f83
+```
+
+
+## logic gates
 - https://en.wikipedia.org/wiki/Quantum_logic_gate
 - https://en.wikipedia.org/wiki/List_of_quantum_logic_gates
 
 list of some common quantum gates:
 ```
-Hadamard gate (H gate):
+## Hadamard gate (H gate):
 [1 1]
 [1 -1]
 
-Pauli-X gate (NOT gate):
+## Pauli-X gate (NOT gate):
 [0 1]
 [1 0]
 
-Pauli-Y gate:
+## Pauli-Y gate:
 [0 -i]
 [i 0]
 
-Pauli-Z gate:
+## Pauli-Z gate:
 [1 0]
 [0 -1]
 
-Phase shift gate (S gate):
+## Phase shift gate (S gate):
 [1 0]
 [0 i]
 
-T gate:
+## T gate:
 [1 0]
 [0 e^(iπ/4)]
 
-Controlled-NOT (CNOT) gate:
+## Controlled-NOT (CNOT) gate:
 [1 0 0 0]
 [0 1 0 0]
 [0 0 0 1]
 [0 0 1 0]
 
-Controlled-X (CX) gate:
+## Controlled-X (CX) gate:
 [1 0 0 0]
 [0 1 0 0]
 [0 0 0 1]
 [0 0 1 0]
 
-Controlled-Y (CY) gate:
+## Controlled-Y (CY) gate:
 [1 0 0 0]
 [0 1 0 0]
 [0 0 0 -i]
 [0 0 i 0]
 
-Controlled-Z (CZ) gate:
+## Controlled-Z (CZ) gate:
 [1 0 0 0]
 [0 1 0 0]
 [0 0 1 0]
 [0 0 0 -1]
 
-Toffoli gate:
+## Toffoli gate:
 [1 0 0 0 0 0 0 0]
 [0 1 0 0 0 0 0 0]
 [0 0 1 0 0 0 0 0]
@@ -305,13 +323,13 @@ Toffoli gate:
 [0 0 0 0 0 0 0 1]
 [0 0 0 0 0 0 1 0]
 
-SWAP gate:
+## SWAP gate:
 [1 0 0 0]
 [0 0 1 0]
 [0 1 0 0]
 [0 0 0 1]
 
-FREDKIN gate:
+## FREDKIN gate:
 [1 0 0 0 0 0]
 [0 1 0 0 0 0]
 [0 0 1 0 0 0]
@@ -319,44 +337,53 @@ FREDKIN gate:
 [0 0 0 0 0 1]
 [0 0 0 0 1 0]
 ```
-more
+## The Rotation gates,
+which include the RX, RY, and RZ gates, which apply rotations to the state of a qubit around the x, y, and z axes, respectively.
+
+## The X Rotations gate (RX), 
+which applies a rotation around the x-axis of the Bloch sphere:
 ```
-The Rotation gates, which include the RX, RY, and RZ gates, which apply rotations to the state of a qubit around the x, y, and z axes, respectively.
-
-The X Rotations gate (RX), which applies a rotation around the x-axis of the Bloch sphere:
 [cos(θ/2) -isin(θ/2)]
 [isin(θ/2) cos(θ/2)]
-
-The Y Rotations gate (RY), which applies a rotation around the y-axis of the Bloch sphere:
+```
+## The Y Rotations gate (RY), 
+which applies a rotation around the y-axis of the Bloch sphere:
+```
 [cos(θ/2) -isin(θ/2)]
 [isin(θ/2) cos(θ/2)]
-
-The Z Rotations gate (RZ), which applies a rotation around the z-axis of the Bloch sphere:
+```
+## The Z Rotations gate (RZ), 
+which applies a rotation around the z-axis of the Bloch sphere:
+```
 [e^(-iθ/2) 0]
 [0 e^(iθ/2)]
+```
+## The Quantum Fourier Transform (QFT) gate, 
+which is a multi-qubit gate that applies the quantum Fourier transform to the state of a qubit register.
 
-The Quantum Fourier Transform (QFT) gate, which is a multi-qubit gate that applies the quantum 
-Fourier transform to the state of a qubit register.
-
-The Quantum Amplitude Amplification (QAA) gate, which is a multi-qubit gate that amplifies the 
+## The Quantum Amplitude Amplification (QAA) gate, 
+which is a multi-qubit gate that amplifies the 
 amplitude of a desired state in a quantum state superposition.
 
-The Qubit Swap gate, which swaps the state of two qubits.
+## The Qubit Swap gate, 
+which swaps the state of two qubits.
 
-The Qubit Rotation gate, which applies a rotation to the state of a qubit.
+## The Qubit Rotation gate, 
+which applies a rotation to the state of a qubit.
 
-The Qubit Inversion gate, which flips the state of a qubit.
+## The Qubit Inversion gate, 
+which flips the state of a qubit.
 
-The Qubit Phase Shift gate, which applies a phase shift to the state of a qubit.
+## The Qubit Phase Shift gate, 
+which applies a phase shift to the state of a qubit.
 
-The Qubit Amplitude Amplification gate, which amplifies the amplitude of a desired state in a 
+## The Qubit Amplitude Amplification gate, 
+which amplifies the amplitude of a desired state in a 
 quantum state superposition.
 
-The Quantum Logic gate, which is a multi-qubit gate that performs a logical operation 
+## The Quantum Logic gate, 
+which is a multi-qubit gate that performs a logical operation 
 on the state of a qubit register.
-```
-
-
 
 
 
