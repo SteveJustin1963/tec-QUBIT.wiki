@@ -267,6 +267,30 @@ However, there are still challenges to implementing large-scale quantum computer
 
 Overall, while the KLM protocol has been shown to work in experimental settings and has contributed significantly to the development of quantum computing, there is still much research needed to determine its feasibility as a practical technology for large-scale quantum information processing.
 
+##  overview of qubits and modes in the context of LOQC in the KLM scheme.
+qubits and modes play a crucial role in the implementation of LOQC in the KLM scheme, and Fock states provide a convenient way to represent the state of the system.
+
+In the KLM protocol, qubits are usually represented using single photons in two modes, vertical (V) and horizontal (H). The state of the system can be represented using Fock states, which describe the occupation of photons in different modes. For example, the state |0⟩ can be represented as |0,1⟩, indicating that there is no photon in the vertical mode and one photon in the horizontal mode. Similarly, the state |1⟩ can be represented as |1,0⟩.
+
+The notations for Fock states are useful in describing various aspects of quantum computing, communication, and cryptography. For example, the loss of a photon can be easily described by adding the vacuum state |0,0⟩, which represents zero photons in both modes. Entangled states of two photons can also be described using Fock states. The singlet state, which represents two linked photons with an overall spin quantum number of 0, can be described using the basis states |1,0⟩ and |0,1⟩ as (|1,0⟩a|0,1⟩b - |0,1⟩a|1,0⟩b)/√2, where a and b represent two separated modes.
+
+## state measurement or readout is a crucial operation in quantum computing, 
+as it allows us to extract information about the state of a qubit. In the KLM protocol, state measurement is performed by detecting photons in specific modes using photon detectors. For example, to measure the state of a qubit represented by a single photon in the V mode, a photon detector is placed at the V mode output. If a photon is detected, the state is inferred to be |1⟩, and if no photon is detected, the state is inferred to be |0⟩.
+
+It's worth noting that photon loss and detector inefficiency can lead to errors in the measurement results, and these errors can accumulate and propagate through the circuit, leading to computational errors. To address this issue, various error correction and fault-tolerant techniques have been developed, such as encoding qubits in larger, redundant states, and using error-correcting codes to detect and correct errors.
+
+## error correction in quantum computing?
+In classical computing, error correction is a process of detecting and correcting errors that occur during data transmission or storage. Similarly, in quantum computing, error correction refers to a set of techniques that aim to protect quantum information from decoherence and errors due to the imperfect nature of quantum devices.
+
+Quantum states are highly sensitive to external noise, and even a small amount of interaction with the environment can lead to errors. For example, if a qubit is stored in a physical system that is not perfectly isolated, the state of the qubit will decohere over time, leading to errors in computation. Moreover, any imperfect operation in a quantum circuit can introduce errors, and the errors can accumulate as the circuit becomes more complex.
+
+To address these issues, error correction techniques use redundancy and quantum error-correcting codes to protect quantum information from errors. These codes are designed such that errors can be detected and corrected by measuring a set of redundant qubits without destroying the original quantum information. The redundant qubits are used to encode the quantum information in a way that allows errors to be detected and corrected without knowing which qubits are affected.
+
+There are different types of error correction codes in quantum computing, such as the stabilizer codes and the surface code. These codes require additional qubits and measurements to detect and correct errors. While these techniques can reduce the impact of errors on quantum computation, they also introduce additional complexity and overhead to the computation. Therefore, developing efficient and scalable error correction techniques is a critical challenge in quantum computing research.
+
+
+
+
 ## there are alternative approaches to quantum computing 
 that are being developed, some of which may have advantages over the KLM protocol in certain settings. Here are a few examples:
 - Gate-based quantum computing: This approach uses quantum gates to manipulate qubits, similar to how classical computers use logic gates to manipulate bits. It can be implemented using a variety of physical systems, including superconducting circuits, trapped ions, and spin qubits.
