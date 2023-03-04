@@ -85,6 +85,8 @@ Note that this code is only a simple simulation of a single qubit in superpositi
 
 ## Trapped ion 
 quantum computer is one proposed approach to a large-scale quantum computer. Ions, or charged atomic particles, can be confined and suspended in free space using electromagnetic fields. Qubits are stored in stable electronic states of each ion, and quantum information can be transferred through the collective quantized motion of the ions in a shared trap (interacting through the Coulomb force).
+
+
 ![image](https://user-images.githubusercontent.com/58069246/168207454-cc6a2071-af5d-4573-9c68-e3f67c1d8f4c.png)
 
 
