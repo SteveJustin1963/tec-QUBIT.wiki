@@ -20,6 +20,8 @@ In particle physics, the Dirac equation is a relativistic wave equation derived 
 
 
 
+
+
 ## Eigenstate
 a state of a quantized dynamic system (such as an atom, molecule, or crystal) in which one of the variables defining the state (such as energy or angular momentum) has a determinate fixed value.
 
@@ -28,6 +30,57 @@ specifies its total energy—i.e., the sum of its kinetic energy (that of motion
 
 ## Difference between Lagrangian and Hamiltonian mechanics 
 is that Lagrangian mechanics describe the difference between kinetic and potential energies, whereas Hamiltonian mechanics describe the sum of kinetic and potential energies.
+
+## simulate a qubit in superposition using C code
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+#include <math.h>
+
+#define NUM_SHOTS 1000 // number of times to measure the qubit
+
+int main() {
+    // Initialize the qubit in the |0⟩ state
+    double alpha = 1.0;
+    double beta = 0.0;
+
+    // Apply the Hadamard gate to put the qubit in superposition
+    double sqrt2 = sqrt(2.0);
+    alpha = 1.0 / sqrt2;
+    beta = 1.0 / sqrt2;
+
+    // Measure the qubit multiple times
+    int num_zeros = 0;
+    int num_ones = 0;
+    srand(time(NULL)); // seed the random number generator
+    for (int i = 0; i < NUM_SHOTS; i++) {
+        // Generate a random number between 0 and 1
+        double rand_num = (double) rand() / RAND_MAX;
+
+        // If the random number is less than the probability of |0⟩, the measurement result is |0⟩
+        if (rand_num < pow(alpha, 2)) {
+            num_zeros++;
+        } else {
+            num_ones++;
+        }
+    }
+
+    // Print the measurement results
+    printf("Measured %d |0⟩ states (%.2f%%) and %d |1⟩ states (%.2f%%)\n", num_zeros, (double) num_zeros / NUM_SHOTS * 100.0, num_ones, (double) num_ones / NUM_SHOTS * 100.0);
+
+    return 0;
+}
+```
+In this code, we start by initializing the qubit in the |0⟩ state, represented by alpha = 1.0 and beta = 0.0. We then apply the Hadamard gate to the qubit to put it in a superposition of |0⟩ and |1⟩ states, represented by alpha = 1/sqrt(2) and beta = 1/sqrt(2).
+
+We then measure the qubit multiple times using a random number generator. For each measurement, we generate a random number between 0 and 1, and compare it to the probability of the qubit being in the |0⟩ state, which is given by the square of the magnitude of the alpha coefficient. If the random number is less than the probability of the |0⟩ state, we count the measurement as a |0⟩ result. Otherwise, we count it as a |1⟩ result.
+
+Finally, we print the measurement results to the console, which should show roughly equal numbers of |0⟩ and |1⟩ results, reflecting the fact that the qubit is in a superposition of |0⟩ and |1⟩ states.
+
+Note that this code is only a simple simulation of a single qubit in superposition, and does not represent the full complexity of a real quantum system. It also assumes an idealized scenario without taking into account noise or other sources of error.
+
 
 
 ## Trapped ion 
