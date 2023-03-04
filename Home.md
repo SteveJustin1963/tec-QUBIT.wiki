@@ -31,55 +31,7 @@ specifies its total energy—i.e., the sum of its kinetic energy (that of motion
 ## Difference between Lagrangian and Hamiltonian mechanics 
 is that Lagrangian mechanics describe the difference between kinetic and potential energies, whereas Hamiltonian mechanics describe the sum of kinetic and potential energies.
 
-## simulate a qubit in superposition using C code
 
-```
-#include <stdio.h>
-#include <stdlib.h>
-#include <time.h>
-#include <math.h>
-
-#define NUM_SHOTS 1000 // number of times to measure the qubit
-
-int main() {
-    // Initialize the qubit in the |0⟩ state
-    double alpha = 1.0;
-    double beta = 0.0;
-
-    // Apply the Hadamard gate to put the qubit in superposition
-    double sqrt2 = sqrt(2.0);
-    alpha = 1.0 / sqrt2;
-    beta = 1.0 / sqrt2;
-
-    // Measure the qubit multiple times
-    int num_zeros = 0;
-    int num_ones = 0;
-    srand(time(NULL)); // seed the random number generator
-    for (int i = 0; i < NUM_SHOTS; i++) {
-        // Generate a random number between 0 and 1
-        double rand_num = (double) rand() / RAND_MAX;
-
-        // If the random number is less than the probability of |0⟩, the measurement result is |0⟩
-        if (rand_num < pow(alpha, 2)) {
-            num_zeros++;
-        } else {
-            num_ones++;
-        }
-    }
-
-    // Print the measurement results
-    printf("Measured %d |0⟩ states (%.2f%%) and %d |1⟩ states (%.2f%%)\n", num_zeros, (double) num_zeros / NUM_SHOTS * 100.0, num_ones, (double) num_ones / NUM_SHOTS * 100.0);
-
-    return 0;
-}
-```
-In this code, we start by initializing the qubit in the |0⟩ state, represented by alpha = 1.0 and beta = 0.0. We then apply the Hadamard gate to the qubit to put it in a superposition of |0⟩ and |1⟩ states, represented by alpha = 1/sqrt(2) and beta = 1/sqrt(2).
-
-We then measure the qubit multiple times using a random number generator. For each measurement, we generate a random number between 0 and 1, and compare it to the probability of the qubit being in the |0⟩ state, which is given by the square of the magnitude of the alpha coefficient. If the random number is less than the probability of the |0⟩ state, we count the measurement as a |0⟩ result. Otherwise, we count it as a |1⟩ result.
-
-Finally, we print the measurement results to the console, which should show roughly equal numbers of |0⟩ and |1⟩ results, reflecting the fact that the qubit is in a superposition of |0⟩ and |1⟩ states.
-
-Note that this code is only a simple simulation of a single qubit in superposition, and does not represent the full complexity of a real quantum system. It also assumes an idealized scenario without taking into account noise or other sources of error.
 
 
 
@@ -165,10 +117,147 @@ https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)
 
 
 ## particle in a double-well potential
-xxxxxx
+The double-well potential is a classical potential that describes a system with two potential wells, separated by a barrier. When this potential is used in quantum mechanics, it provides a classic example of a particle in a potential with multiple minima.
+
+In this system, the particle is confined to the region between the two potential wells, and its motion is described by the Schrödinger equation. When the barrier between the wells is high, the particle is mostly localized in one well, and its energy spectrum resembles that of a simple harmonic oscillator. As the barrier is lowered, the particle can tunnel through the barrier, and its energy spectrum becomes more complex, exhibiting split energy levels due to the tunneling phenomenon.
+
+The double-well potential is a classic example because it demonstrates some of the key features of quantum mechanics, such as tunneling and the quantization of energy levels. It also illustrates the importance of potential barriers in quantum systems and the concept of wave-particle duality. The double-well potential is used in many areas of physics, including condensed matter physics, quantum computing, and quantum optics, and is a cornerstone example in the study of quantum mechanics.
+
+The particle in a double-well potential is a classic example in quantum mechanics, which describes the behavior of a particle in a potential energy function that resembles two wells. The system is modeled using the Schrödinger equation, and the wave function of the system can be obtained using numerical methods.
+
+Here's an example of how to simulate the particle in a double-well potential using C code:
+
+```
+#include <stdio.h>
+#include <math.h>
+
+#define PI 3.14159265359
+#define L 10.0 // Length of the system
+#define N 1000 // Number of spatial points
+#define dt 0.001 // Time step
+#define dx (L / N) // Spatial step
+
+int main() {
+    // Initialize the wave function
+    double psi[N];
+    for (int i = 0; i < N; i++) {
+        psi[i] = sin(i * PI / N);
+    }
+
+    // Set up the potential energy function
+    double V[N];
+    for (int i = 0; i < N; i++) {
+        double x = i * dx;
+        V[i] = pow(x, 2) - 2.0 * exp(-pow((x - L/4.0), 2)) - 2.0 * exp(-pow((x - 3.0 * L/4.0), 2));
+    }
+
+    // Evolve the wave function in time
+    for (int t = 0; t < 10000; t++) {
+        // Apply the kinetic energy operator using the finite difference method
+        double d2psi[N];
+        for (int i = 1; i < N-1; i++) {
+            d2psi[i] = (psi[i+1] - 2.0 * psi[i] + psi[i-1]) / pow(dx, 2);
+        }
+
+        // Apply the potential energy operator
+        double psi_new[N];
+        for (int i = 0; i < N; i++) {
+            psi_new[i] = psi[i] - (dt / 2.0) * (d2psi[i] + V[i] * psi[i]);
+        }
+
+        // Apply the kinetic energy operator again
+        for (int i = 1; i < N-1; i++) {
+            d2psi[i] = (psi_new[i+1] - 2.0 * psi_new[i] + psi_new[i-1]) / pow(dx, 2);
+        }
+
+        // Apply the time evolution operator
+        for (int i = 0; i < N; i++) {
+            psi[i] = psi[i] - dt * (d2psi[i] + V[i] * psi_new[i]);
+        }
+
+        // Normalize the wave function
+        double norm = 0.0;
+        for (int i = 0; i < N; i++) {
+            norm += pow(psi[i], 2);
+        }
+        norm = sqrt(norm * dx);
+        for (int i = 0; i < N; i++) {
+            psi[i] /= norm;
+        }
+
+        // Print the wave function at certain times
+        if (t % 100 == 0) {
+            for (int i = 0; i < N; i++) {
+                printf("%.5f %.5f\n", i * dx, psi[i]);
+            }
+            printf("\n");
+        }
+    }
+
+    return 0;
+}
+```
+In this code, we start by initializing the wave function of the particle using the sin function. We then set up the potential energy function, which is a combination of a quadratic term
 
 ##  qubit
-xxxxx
+A qubit (short for quantum bit) is a unit of quantum information used in quantum computing and quantum communication. Unlike classical bits, which can only take on values of 0 or 1, qubits can exist in a superposition of both states simultaneously. This means that a qubit can represent more than one classical bit of information at once.
+
+In quantum mechanics, the state of a qubit is described by a complex vector in a two-dimensional Hilbert space. This vector can be represented as a linear combination of the two basis states, typically denoted as |0⟩ and |1⟩, which correspond to the classical bit values of 0 and 1, respectively. A qubit in superposition can be represented as α|0⟩ + β|1⟩, where α and β are complex numbers that determine the probability amplitudes of measuring the qubit in either the |0⟩ or |1⟩ state.
+
+Qubits can be physically implemented in various ways, such as using the spin of an electron or the polarization of a photon. They are highly fragile, and their state can be easily disrupted by environmental noise and decoherence, making it challenging to maintain quantum coherence and perform reliable quantum operations. However, if qubits can be successfully manipulated and controlled, they can be used to perform quantum algorithms that are exponentially faster than classical algorithms for certain tasks, such as factoring large numbers or simulating quantum systems.
+
+## simulate a qubit in superposition using C code
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+#include <math.h>
+
+#define NUM_SHOTS 1000 // number of times to measure the qubit
+
+int main() {
+    // Initialize the qubit in the |0⟩ state
+    double alpha = 1.0;
+    double beta = 0.0;
+
+    // Apply the Hadamard gate to put the qubit in superposition
+    double sqrt2 = sqrt(2.0);
+    alpha = 1.0 / sqrt2;
+    beta = 1.0 / sqrt2;
+
+    // Measure the qubit multiple times
+    int num_zeros = 0;
+    int num_ones = 0;
+    srand(time(NULL)); // seed the random number generator
+    for (int i = 0; i < NUM_SHOTS; i++) {
+        // Generate a random number between 0 and 1
+        double rand_num = (double) rand() / RAND_MAX;
+
+        // If the random number is less than the probability of |0⟩, the measurement result is |0⟩
+        if (rand_num < pow(alpha, 2)) {
+            num_zeros++;
+        } else {
+            num_ones++;
+        }
+    }
+
+    // Print the measurement results
+    printf("Measured %d |0⟩ states (%.2f%%) and %d |1⟩ states (%.2f%%)\n", num_zeros, (double) num_zeros / NUM_SHOTS * 100.0, num_ones, (double) num_ones / NUM_SHOTS * 100.0);
+
+    return 0;
+}
+```
+In this code, we start by initializing the qubit in the |0⟩ state, represented by alpha = 1.0 and beta = 0.0. We then apply the Hadamard gate to the qubit to put it in a superposition of |0⟩ and |1⟩ states, represented by alpha = 1/sqrt(2) and beta = 1/sqrt(2).
+
+We then measure the qubit multiple times using a random number generator. For each measurement, we generate a random number between 0 and 1, and compare it to the probability of the qubit being in the |0⟩ state, which is given by the square of the magnitude of the alpha coefficient. If the random number is less than the probability of the |0⟩ state, we count the measurement as a |0⟩ result. Otherwise, we count it as a |1⟩ result.
+
+Finally, we print the measurement results to the console, which should show roughly equal numbers of |0⟩ and |1⟩ results, reflecting the fact that the qubit is in a superposition of |0⟩ and |1⟩ states.
+
+Note that this code is only a simple simulation of a single qubit in superposition, and does not represent the full complexity of a real quantum system. It also assumes an idealized scenario without taking into account noise or other sources of error.
+
+
+
 
 ## Fourier checking
 Fourier checking refers to the process of using Fourier analysis to verify the accuracy of a mathematical model or simulation.
