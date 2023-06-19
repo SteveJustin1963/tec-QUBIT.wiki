@@ -617,4 +617,6 @@ more
 - https://www.sciencealert.com/new-chip-promises-to-bridge-the-gap-between-classical-and-quantum-computing
 - https://www.eurekalert.org/pub_releases/2019-09/pu-mq091719.php
 - https://qiskit.org/
+- https://jonathan-hui.medium.com/qc-how-to-build-a-quantum-computer-with-trapped-ions-88b958b81484
+
 
