@@ -449,7 +449,7 @@ The qubit-based approach allows for the implementation of quantum algorithms usi
 
 While the qubit-based approach is simpler than the KLM protocol in some ways, it still requires careful control and manipulation of individual qubits to perform quantum gates and avoid errors. Nonetheless, it remains one of the most promising approaches to quantum computing and is being actively pursued by researchers around the world.
 
-## list of some of the most commonly used quantum gates in quantum computing:
+##  quantum gates:
 - Pauli gates: There are three Pauli gates: the Pauli-X gate (also known as the NOT gate), the Pauli-Y gate, and the Pauli-Z gate. These gates are single-qubit gates that perform rotations around the X, Y, and Z axes of the Bloch sphere.
 - Hadamard gate: The Hadamard gate is a single-qubit gate that performs a rotation of 180 degrees around the axis halfway between the X and Z axes of the Bloch sphere. It is often used to create superposition states.
 - CNOT gate: The CNOT (controlled-NOT) gate is a two-qubit gate that flips the second qubit if the first qubit is in the state |1>. It is commonly used in quantum error correction and quantum teleportation.
