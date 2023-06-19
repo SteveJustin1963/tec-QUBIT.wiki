@@ -36,7 +36,12 @@ is that Lagrangian mechanics describe the difference between kinetic and potenti
 
 
 ## Trapped ion 
-quantum computer is one proposed approach to a large-scale quantum computer. Ions, or charged atomic particles, can be confined and suspended in free space using electromagnetic fields. Qubits are stored in stable electronic states of each ion, and quantum information can be transferred through the collective quantized motion of the ions in a shared trap (interacting through the Coulomb force).
+A trapped ion quantum computer is a proposed approach to building a large-scale quantum computer. It involves confining and suspending ions, or charged atomic particles, in free space using electromagnetic fields. These trapped ions serve as qubits, with quantum information stored in their stable electronic states. The collective quantized motion of the ions in a shared trap enables the transfer of quantum information, facilitated by the Coulomb force between the ions. Laser beams are employed to induce coupling between the qubit states, allowing for operations such as single-qubit operations and the creation of entanglement between qubits. This architecture shows promise for achieving a scalable quantum computer capable of performing complex quantum computations.
+
+Trapped ion systems have demonstrated the fundamental operations of a quantum computer with high accuracy. They offer long qubit coherence times, making them suitable for implementing complex quantum algorithms. However, scaling up trapped ion systems to a large number of qubits is a challenge. To address this, researchers are exploring techniques such as ion transport, where ions can be shuttled between different trapping zones or traps, allowing for the creation of larger systems. Another approach involves connecting multiple ion traps using photonic links, enabling the creation of larger entangled states across different traps.
+
+The field has made significant progress, and trapped ion quantum computers are considered one of the most promising architectures for scalable, universal quantum computing. As of April 2018, the largest number of particles to be controllably entangled was 20 trapped ions, but further advancements have likely been made since then. Ongoing research focuses on increasing the number of qubits, improving operation fidelity, and reducing sources of error to build larger and more powerful trapped ion quantum computers.
+
 
 
 ![image](https://user-images.githubusercontent.com/58069246/168207454-cc6a2071-af5d-4573-9c68-e3f67c1d8f4c.png)
